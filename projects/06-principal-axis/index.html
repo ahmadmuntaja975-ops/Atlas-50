@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Principal Axis</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#baff90">
+<nav><a href="../../index.html">← Atlas / 50</a>Machine learning · 06</nav>
+<h1>Principal Axis</h1><p>Compress a two-dimensional cloud onto its strongest PCA direction.</p>
+<main><article><label>One x y point per line.
+<textarea id="source" rows="11" spellcheck="false">1 2
+2 2
+3 4
+4 6
+6 7
+7 10</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
