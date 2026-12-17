@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kernel Vision</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#d2acff">
+<nav><a href="../../index.html">← Atlas / 50</a>Signals & data · 39</nav>
+<h1>Kernel Vision</h1><p>Apply Sobel edge detection to a grayscale matrix and inspect gradient magnitude.</p>
+<main><article><label>At least 3 rows and 3 columns of intensities. Border pixels are omitted.
+<textarea id="source" rows="11" spellcheck="false">0 0 0 0 0 0
+0 0 20 80 80 80
+0 0 20 80 80 80
+0 0 20 80 80 80
+0 0 0 0 0 0</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
