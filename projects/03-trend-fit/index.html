@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trend Fit</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#baff90">
+<nav><a href="../../index.html">← Atlas / 50</a>Machine learning · 03</nav>
+<h1>Trend Fit</h1><p>Estimate a least-squares trend, residuals and a forecast.</p>
+<main><article><label>Prediction x first, then observed x y rows.
+<textarea id="source" rows="11" spellcheck="false">9
+1 3
+2 5
+3 8
+4 8
+5 11
+6 14</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
