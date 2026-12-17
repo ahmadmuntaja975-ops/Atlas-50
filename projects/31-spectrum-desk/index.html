@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spectrum Desk</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#d2acff">
+<nav><a href="../../index.html">← Atlas / 50</a>Signals & data · 31</nav>
+<h1>Spectrum Desk</h1><p>Resolve frequency peaks with a one-sided discrete Fourier transform.</p>
+<main><article><label>Sample rate in Hz, then 2–1024 samples on one line.
+<textarea id="source" rows="11" spellcheck="false">16
+0 1 0 -1 0 1 0 -1 0 1 0 -1 0 1 0 -1</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
