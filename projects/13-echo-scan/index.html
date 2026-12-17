@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echo Scan</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#9ccaff">
+<nav><a href="../../index.html">← Atlas / 50</a>Language & search · 13</nav>
+<h1>Echo Scan</h1><p>Detect near-duplicate passages using word bigram Jaccard similarity.</p>
+<main><article><label>One passage per line, at least two words each.
+<textarea id="source" rows="11" spellcheck="false">search across local files
+search across local documents
+the night sky
+local files search across</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
