@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brief Graph</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#9ccaff">
+<nav><a href="../../index.html">← Atlas / 50</a>Language & search · 20</nav>
+<h1>Brief Graph</h1><p>Rank sentences by graph centrality and extract a two-line summary.</p>
+<main><article><label>One sentence per line. Edges use shared vocabulary.
+<textarea id="source" rows="11" spellcheck="false">Students built a local search tool.
+The tool ranks local documents.
+Search helps students find documents.
+A separate team studies astronomy.</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
