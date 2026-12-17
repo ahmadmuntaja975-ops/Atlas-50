@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Allocator</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#ffa884">
+<nav><a href="../../index.html">← Atlas / 50</a>Optimization · 28</nav>
+<h1>Room Allocator</h1><p>Minimize rooms while scheduling overlapping classes with reusable end times.</p>
+<main><article><label>Start and end in minutes from midnight. Use one row per class.
+<textarea id="source" rows="11" spellcheck="false">480 570
+510 600
+570 660
+540 630
+660 750</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
