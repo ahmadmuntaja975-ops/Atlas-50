@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tour Solver</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#ffa884">
+<nav><a href="../../index.html">← Atlas / 50</a>Optimization · 27</nav>
+<h1>Tour Solver</h1><p>Solve a closed traveling salesperson tour exactly with bitmask memoization.</p>
+<main><article><label>Enter 2–13 x y locations. The first is the depot.
+<textarea id="source" rows="11" spellcheck="false">0 0
+3 4
+6 2
+1 6
+7 7
+8 1</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
