@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit Trail</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#9ccaff">
+<nav><a href="../../index.html">← Atlas / 50</a>Language & search · 14</nav>
+<h1>Edit Trail</h1><p>Reconstruct a minimum-cost Levenshtein edit script.</p>
+<main><article><label>Two strings of up to 500 characters each.
+<textarea id="source" rows="11" spellcheck="false">kitten
+sitting</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
