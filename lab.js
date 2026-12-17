@@ -34,7 +34,7 @@ function paint(values,mode){
   const points=values.map((v,i)=>Array.isArray(v)?v:[i,v])
   let xs=points.map(p=>p[0]),ys=points.map(p=>p[1])
   let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(0,...ys),y1=Math.max(0,...ys)
-  const X=x=>76+840*(x-x0)/(x1-x0||1),Y=y=>420-380*(y-y0)/(y1-y0||1)
+  const X=x=>86+840*(x-x0)/(x1-x0||1),Y=y=>420-380*(y-y0)/(y1-y0||1)
   c.font='18px monospace'
   c.fillStyle='#a5b6bf'
   for(let i=0;i<=4;i++){
@@ -55,7 +55,10 @@ function paint(values,mode){
     else if(mode==='dots'){c.beginPath();c.arc(X(x),Y(y),7,0,7);c.fill()}
     else c.lineTo(X(x),Y(y))
   }
-  if(mode==='line')c.stroke()
+  if(mode==='line'){
+    c.stroke()
+    if(points.length===1){c.beginPath();c.arc(X(x0),Y(ys[0]),5,0,7);c.fill()}
+  }
 }
 const sample=$('source').value
 let last
