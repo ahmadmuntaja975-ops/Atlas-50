@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rating Lens</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#baff90">
+<nav><a href="../../index.html">← Atlas / 50</a>Machine learning · 10</nav>
+<h1>Rating Lens</h1><p>Recommend unrated items by similarity to other users on shared ratings.</p>
+<main><article><label>First user is the target. Columns are items rated 1–5 or 0 for missing.
+<textarea id="source" rows="11" spellcheck="false">5 4 0 1 0
+4 5 5 1 2
+1 2 1 5 5
+5 4 4 2 3</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
