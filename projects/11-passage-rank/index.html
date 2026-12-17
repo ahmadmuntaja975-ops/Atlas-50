@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passage Rank</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#9ccaff">
+<nav><a href="../../index.html">← Atlas / 50</a>Language & search · 11</nav>
+<h1>Passage Rank</h1><p>Retrieve passages using BM25 with length normalization.</p>
+<main><article><label>Query on the first line, then one passage per line.
+<textarea id="source" rows="11" spellcheck="false">local document search
+Search local files offline
+A document search engine ranks each document
+Learn linear algebra
+Local search with embeddings</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
