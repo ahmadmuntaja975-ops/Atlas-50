@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>State Tracker</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#d2acff">
+<nav><a href="../../index.html">← Atlas / 50</a>Signals & data · 32</nav>
+<h1>State Tracker</h1><p>Denoise a scalar random walk using a Kalman filter and track uncertainty.</p>
+<main><article><label>Process variance and measurement variance, then observations.
+<textarea id="source" rows="11" spellcheck="false">0.1 2
+10 11 9 14 12 12 13 11 15 14 15 16 15</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
