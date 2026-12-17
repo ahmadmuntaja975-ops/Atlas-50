@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bucket Gate</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#ffdb83">
+<nav><a href="../../index.html">← Atlas / 50</a>Computer systems · 47</nav>
+<h1>Bucket Gate</h1><p>Replay a token bucket rate limiter and explain rejected requests.</p>
+<main><article><label>Capacity and refill per second, then ordered timestamp and cost.
+<textarea id="source" rows="11" spellcheck="false">5 2
+0 4
+0.25 2
+1 2
+1.25 1
+1.5 2
+3 3</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
