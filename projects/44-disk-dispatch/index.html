@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disk Dispatch</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#ffdb83">
+<nav><a href="../../index.html">← Atlas / 50</a>Computer systems · 44</nav>
+<h1>Disk Dispatch</h1><p>Compare seek distance for arrival order, shortest seek and upward LOOK.</p>
+<main><article><label>Initial head location then a line of track requests.
+<textarea id="source" rows="11" spellcheck="false">53
+98 183 37 122 14 124 65 67</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
