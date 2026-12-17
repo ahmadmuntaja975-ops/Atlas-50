@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intent Router</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#9ccaff">
+<nav><a href="../../index.html">← Atlas / 50</a>Language & search · 12</nav>
+<h1>Intent Router</h1><p>Learn intent probabilities with a multinomial naive Bayes model.</p>
+<main><article><label>Query first. Start each training line with an intent name.
+<textarea id="source" rows="11" spellcheck="false">where is my package
+shipping track my package
+shipping where is my order
+returns refund this item
+returns return order
+billing card payment</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
