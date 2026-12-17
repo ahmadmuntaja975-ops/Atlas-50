@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retrieval Audit</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#9ccaff">
+<nav><a href="../../index.html">← Atlas / 50</a>Language & search · 18</nav>
+<h1>Retrieval Audit</h1><p>Evaluate ranked retrieval with reciprocal rank, recall and average precision.</p>
+<main><article><label>Each line has relevant IDs then a colon then retrieved IDs in order.
+<textarea id="source" rows="11" spellcheck="false">a c : a b c
+b : a c b
+d e : d a b
+x : z</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
