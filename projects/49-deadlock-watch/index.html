@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deadlock Watch</title><link rel="stylesheet" href="../../ui.css">
+<body style="--accent:#ffdb83">
+<nav><a href="../../index.html">← Atlas / 50</a>Computer systems · 49</nav>
+<h1>Deadlock Watch</h1><p>Detect circular waits by finding strongly connected components with Tarjan’s algorithm.</p>
+<main><article><label>Each row names a waiting process and the process it depends on.
+<textarea id="source" rows="11" spellcheck="false">P1 P2
+P2 P3
+P3 P1
+P4 P2
+P5 P6
+P6 P5</textarea></label>
+<div class="row"><button id="go">Run →</button><button id="reset">Reset sample</button></div></article>
+<article><div class="row"><b>Results</b><button id="save">Export JSON ↓</button></div>
+<canvas id="plot" width="960" height="480"></canvas><pre aria-live="polite" id="out"></pre></article></main>
+<script src="solve.js"></script><script src="../../lab.js"></script></body></html>
